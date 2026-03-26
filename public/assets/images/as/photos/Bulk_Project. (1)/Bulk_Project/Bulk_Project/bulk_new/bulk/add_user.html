@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add User</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Add User</h2>
+        
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-group">
+                <label for="mobile">Mobile Number</label>
+                <input type="text" id="mobile" name="mobile" required>
+            </div>
+
+            <div class="form-group">
+                <label for="userType">User Type</label>
+                <select id="userType" name="userType">
+                    <option value="user">USER</option>
+                    <option value="admin">ADMIN</option>
+                    <option value="admin">RESELLER</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Active Status</label>
+                <div>
+                    <input type="radio" id="active" name="status" value="active" checked>
+                    <label for="active">Active</label>
+
+                    <input type="radio" id="inactive" name="status" value="inactive">
+                    <label for="inactive">Inactive</label>
+                </div>
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" class="submit-btn" onclick="window.location.href='manage_user.html'">Save User</button>
+                <button type="button" class="cancel-btn" onclick="window.location.href='manage_user.html'">Cancel</button>
+                
+            </div>
+        </form>
+    </div>
+</body>
+</html>
